@@ -1,0 +1,66 @@
+1200233	 Noel_Kalicharan Advanced_topics_in_C:_Core_Concepts_in_Data_Structures Apress 2361589071 2013 QA76.73.C15K35 12/2/2020  12/3/2020
+	
+
+1201237	 Tony_Gaddis/Godfrey_Muganda Starting_Out_with_Java:From_Control_Structures_Through_Data_Structures Addison-Wesley 0321545869 2011 QA76.73.C153S26 30/2/2020 30/3/2020	
+
+
+1300899	 Micheal_Main/Walter_Savitch Data_Structures_and_Other_Objects_Using_C++ Prentice_Hall 0132129485 2010 QA76.73.C153N868 27/2/2020 27/3/2020  
+
+
+1200233	 Nell_Dale/Daniel_Joyce/Chip_Weems Object-Oriented_Data_Structures_Using_Java Jones_&_Bartlett_Learning 1449613543 2011 QA76.58.M532 20/1/2020 20/2/2020 
+
+
+1201237  Micheal_Main/Walter_Savitch Data_Structures_and_Other_Objects_Using_C++ Prentice_Hall 0132129485 2010 QA76.73.C153N868 29/2/2020 29/3/2020  
+
+
+1200233	 Micheal_Main/Walter_Savitch Data_Structures_and_Other_Objects_Using_C++ Prentice_Hall 0132129485 2010 QA76.73.C153N868 13/3/2020 13/4/2020  
+
+
+1502378	 Noel_Kalicharan Advanced_topics_in_C:_Core_Concepts_in_Data_Structures Apress 2361589071 2013 QA76.73.C15K35 12/3/2020  12/4/2020
+	
+
+1603679	 Tony_Gaddis/Godfrey_Muganda Starting_Out_with_Java:From_Control_Structures_Through_Data_Structures Addison-Wesley 0321545869 2011 QA76.73.C153S26 17/2/2020 17/3/2020	
+
+
+1603679	 Noel_Kalicharan Advanced_topics_in_C:_Core_Concepts_in_Data_Structures Apress 2361589071 2013 QA76.73.C15K35 26/3/2020  26/4/2020
+
+1310983	 Noel_Kalicharan Advanced_topics_in_C:_Core_Concepts_in_Data_Structures Apress 2361589071 2013 QA76.73.C15K35 28/2/2020 28/3/2020  
+
+
+1502378	 Nell_Dale/Daniel_Joyce/Chip_Weems Object-Oriented_Data_Structures_Using_Java Jones_&_Bartlett_Learning 1449613543 2011 QA76.58.M532 9/2/2020 9/3/2020 
+
+
+1603679  Micheal_Main/Walter_Savitch Data_Structures_and_Other_Objects_Using_C++ Prentice_Hall 0132129485 2010 QA76.73.C153N868 29/2/2020 29/3/2020  
+
+
+1310983 Micheal_Main/Walter_Savitch Data_Structures_and_Other_Objects_Using_C++ Prentice_Hall 0132129485 2010 QA76.73.C153N868 20/3/2020 20/4/2020  
+
+
+1205678  Bjarne_Stroustrup The_C++_Programming_Language Addison-Wesley 0321563840 2008 QA76.73.C153S38 15/1/2020 15/2/2020
+
+
+1309876  Andrew_S_Tanenbaum/Herbert_Bos Modern_Operating_Systems Prentice_Hall 013359162X 2014 QA76.76.O63T36 10/2/2020 10/3/2020
+
+
+1401234  Jon_Bentley Programming_Pearls Addison-Wesley 0201657880 1999 QA76.6.B45 5/1/2020 5/2/2020
+
+
+1504567  Mark_Lutz Learning_Python O'Reilly_Media 0596158068 2013 QA76.73.P98L88 20/2/2020 20/3/2020
+
+
+1203456  Robert_Sedgewick/Kevin_Wayne Algorithms Addison-Wesley 032157351X 2011 QA76.9.A43S43 12/1/2020 12/2/2020
+
+
+1304567  John_L_Vick Programming_Languages:Design_and_Implementation Prentice_Hall 0136076630 2008 QA76.7.V53 8/2/2020 8/3/2020
+
+
+1405678  Donald_E_Knuth The_Art_of_Computer_Programming Addison-Wesley 0201896834 2011 QA76.6.K64 18/1/2020 18/2/2020
+
+
+1506789  Brian_W_Kernighan/Dennis_M_Ritchie The_C_Programming_Language Prentice_Hall 0131103628 1988 QA76.73.C15K47 25/2/2020 25/3/2020
+
+
+1207890  Richard_Stevens/Stephen_Rago Advanced_Programming_in_the_UNIX_Environment Addison-Wesley 0321637739 2008 QA76.76.O63S74 11/2/2020 11/3/2020
+
+
+1308901  Thomas_H_Cormen/Charles_E_Leiserson/Ronald_L_Rivest/Clifford_Stein Introduction_to_Algorithms MIT_Press 0262033844 2009 QA76.9.A43C66 22/1/2020 22/2/2020

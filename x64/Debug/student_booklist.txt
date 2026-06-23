@@ -1,0 +1,208 @@
+
+STUDENT 1
+
+
+Name: Audrey Chan
+Id: 1310983
+Course: IA
+Phone No: 521-3879
+Total Fine: RM0.00
+No books borrowed.
+
+
+*****************************************************************************
+
+STUDENT 2
+
+
+Name: Ben Affleck
+Id: 1201237
+Course: IA
+Phone No: 432-4579
+Total Fine: RM0.00
+No books borrowed.
+
+
+*****************************************************************************
+
+STUDENT 3
+
+
+Name: Ben Ma
+Id: 1603679
+Course: IB
+Phone No: 693-2367
+Total Fine: RM0.00
+No books borrowed.
+
+
+*****************************************************************************
+
+STUDENT 4
+
+
+Name: Chris Hemsworth
+Id: 1405678
+Course: CS
+Phone No: 790-6789
+Total Fine: RM0.00
+No books borrowed.
+
+
+*****************************************************************************
+
+STUDENT 5
+
+
+Name: Emma Watson
+Id: 1203456
+Course: IB
+Phone No: 790-1234
+Total Fine: RM0.00
+No books borrowed.
+
+
+*****************************************************************************
+
+STUDENT 6
+
+
+Name: Gal Gadot
+Id: 1308901
+Course: CS
+Phone No: 790-7890
+Total Fine: RM0.00
+No books borrowed.
+
+
+*****************************************************************************
+
+STUDENT 7
+
+
+Name: Jennifer Lopez
+Id: 1205678
+Course: CS
+Phone No: 790-3456
+Total Fine: RM0.00
+No books borrowed.
+
+
+*****************************************************************************
+
+STUDENT 8
+
+
+Name: Johnny Depp
+Id: 1504567
+Course: CS
+Phone No: 892-4567
+Total Fine: RM0.00
+No books borrowed.
+
+
+*****************************************************************************
+
+STUDENT 9
+
+
+Name: Ken Wong
+Id: 1502378
+Course: CS
+Phone No: 892-3765
+Total Fine: RM0.00
+No books borrowed.
+
+
+*****************************************************************************
+
+STUDENT 10
+
+
+Name: Leonardo DiCaprio
+Id: 1309876
+Course: IB
+Phone No: 790-5678
+Total Fine: RM0.00
+No books borrowed.
+
+
+*****************************************************************************
+
+STUDENT 11
+
+
+Name: Matt Damon
+Id: 1200233
+Course: CS
+Phone No: 790-3233
+Total Fine: RM0.00
+No books borrowed.
+
+
+*****************************************************************************
+
+STUDENT 12
+
+
+Name: Natalie Portman
+Id: 1401234
+Course: IA
+Phone No: 432-8765
+Total Fine: RM0.00
+No books borrowed.
+
+
+*****************************************************************************
+
+STUDENT 13
+
+
+Name: Robert Downey Jr.
+Id: 1304567
+Course: IA
+Phone No: 432-7890
+Total Fine: RM0.00
+No books borrowed.
+
+
+*****************************************************************************
+
+STUDENT 14
+
+
+Name: Salma Hayek
+Id: 1300899
+Course: IB
+Phone No: 790-0000
+Total Fine: RM0.00
+No books borrowed.
+
+
+*****************************************************************************
+
+STUDENT 15
+
+
+Name: Scarlett Johansson
+Id: 1506789
+Course: IB
+Phone No: 892-5678
+Total Fine: RM0.00
+No books borrowed.
+
+
+*****************************************************************************
+
+STUDENT 16
+
+
+Name: Tom Hiddleston
+Id: 1207890
+Course: IA
+Phone No: 432-8901
+Total Fine: RM0.00
+No books borrowed.
+
+
+*****************************************************************************

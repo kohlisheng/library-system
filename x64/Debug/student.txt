@@ -1,0 +1,94 @@
+Student Id = 1200233
+Name = Matt Damon
+course = CS
+Phone Number = 790-3233
+
+
+Student Id = 1201237
+Name = Ben Affleck
+course = IA
+Phone Number = 432-4579
+
+
+Student Id = 1300899
+Name = Salma Hayek
+course = IB
+Phone Number = 790-0000
+
+
+Student Id = 1502378
+Name = Ken Wong
+course = CS
+Phone Number = 892-3765
+
+
+Student Id = 1603679
+Name = Ben Ma
+course = IB
+Phone Number = 693-2367
+
+
+Student Id = 1310983
+Name = Audrey Chan
+course = IA
+Phone Number = 521-3879
+
+
+Student Id = 1205678
+Name = Jennifer Lopez
+course = CS
+Phone Number = 790-3456
+
+
+Student Id = 1309876
+Name = Leonardo DiCaprio
+course = IB
+Phone Number = 790-5678
+
+
+Student Id = 1401234
+Name = Natalie Portman
+course = IA
+Phone Number = 432-8765
+
+
+Student Id = 1504567
+Name = Johnny Depp
+course = CS
+Phone Number = 892-4567
+
+
+Student Id = 1203456
+Name = Emma Watson
+course = IB
+Phone Number = 790-1234
+
+
+Student Id = 1304567
+Name = Robert Downey Jr.
+course = IA
+Phone Number = 432-7890
+
+
+Student Id = 1405678
+Name = Chris Hemsworth
+course = CS
+Phone Number = 790-6789
+
+
+Student Id = 1506789
+Name = Scarlett Johansson
+course = IB
+Phone Number = 892-5678
+
+
+Student Id = 1207890
+Name = Tom Hiddleston
+course = IA
+Phone Number = 432-8901
+
+
+Student Id = 1308901
+Name = Gal Gadot
+course = CS
+Phone Number = 790-7890
